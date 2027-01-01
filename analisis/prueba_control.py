@@ -19,7 +19,8 @@ sys.path.insert(0, str(RAIZ / "analisis"))
 import aplicar  # noqa: E402
 
 AJ = RAIZ / "datos/ajenos"
-CARTAS = {"1418,81": "carta_81_v1.txt", "1418,82": "carta_82_v1.txt"}
+VER = sys.argv[2] if len(sys.argv) > 2 else "v1"
+CARTAS = {"1418,81": f"carta_81_{VER}.txt", "1418,82": f"carta_82_{VER}.txt"}
 
 
 def letras(txt):
@@ -85,5 +86,5 @@ for nombre, f in CARTAS.items():
     n = sum(c >= real for c in ctrl)
     out.append(f"{nombre}: {len(real_txt)} letras de salida; clave real {real:.3f}; 200 barajadas: mediana {ctrl[100]:.3f}, "
                f"máxima {ctrl[-1]:.3f}; barajadas con puntuación igual o mayor que la real: {n}")
-(RAIZ / "resultados" / "prueba_control_v1.txt").write_text("\n".join(out) + "\n", encoding="utf-8")
+(RAIZ / "resultados" / f"prueba_control_{VER}.txt").write_text("\n".join(out) + "\n", encoding="utf-8")
 print("\n".join(out))

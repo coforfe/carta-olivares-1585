@@ -1,0 +1,31 @@
+# Correcciones de la copia v1 a la v2, decididas el 1-1-2027 al volver a mirar la imagen en el visor de PARES (aumentos de 2,2 a 6 veces).
+# Cada una por la forma del signo, nunca solo por el sentido; el motivo va al lado. Columnas: carta, lugar, número del signo en el renglón, v1, v2, motivo.
+carta	lugar	n	v1	v2	motivo
+81	1.04	4	1@?	1@	un 1 cruzado por la barra de enlace y una marca en forma de 6, como en 18@ y 19@; no es el 16 sin barra de 1.08
+81	1.05	9	41	4|	la barra del 4 entra en el palo: el mismo enlace que en 34| del mismo renglón; un 1 suelto sería la cifra
+81	1.05	11	7:?	7'	encima lleva una raya inclinada, no un punto (3,6 veces)
+81	1.05	20	11+?	11+	la barra pasa del segundo palo (6 veces)
+81	1.08	2	12.,?	12.,	punto y rabo de r bien visibles
+81	1.08	5	14e?	14e	se ve entero
+81	1.09	6	33+,?	3+,	un solo 3; detrás, la cruz y el rabo de r
+81	1.10	7	3e	2e	2 en forma de z, como los demás 2e; el 3 de esta mano tiene la cabeza plana
+81	1.10	9	13e,?	12e,	el segundo trazo es un 2 en forma de z
+81	1.11	1	56'	5@'	la figura en forma de 6 va unida al 5: es la marca de u, como en 18@
+81	1.11	9	24|?	25|	el segundo trazo es un 5 de palo largo, no un 4
+81	1.11	10	?°	2e°	un 2 en forma de z con su e, tachado con una raya
+81	1.11	17	3+?	3|:	palo corto unido al 3, con un punto encima; no hay barra que cruce
+81	1.15	12	36	3@	la figura en forma de 6 va unida al 3: marca de u
+81	1.17	4	61	6|	el palo va unido al 6, como en 4|
+81	1.17	15	12|,	12.,	un punto, no un palo, antes del rabo de r (5,5 veces)
+81	1.17	16	2+?	2e?	un 2 en forma de z con el lazo de e y un punto grueso detrás; no es una cruz. Sigue dudoso
+81	1.17	17	3e?	2e	2 en forma de z
+81	1.18	6	11+?	11|	la barra se para en el segundo palo (3,6 veces)
+81	1.18	8	16	1@	1 cruzado y marca en forma de 6, como en 1.04
+82	1.04	10	7.	7;	el punto está abajo, al pie del 7, no a media altura; la clave no da vocal al 7
+82	1.06	11	61,	6|,	el palo va unido al 6
+82	1.08	12	11|?	11|	la barra se para en el palo (3,3 veces)
+82	1.08	17	11+?	11+	la barra pasa del palo (3,3 veces)
+82	1.08	18	41	4|	la barra del 4 entra en el palo, como en la 81
+82	1.09	1	41	4|	igual
+82	1.09	2	61	6|	el palo va unido al 6
+82	1.09	10	12|,?	12.,	un punto y el rabo de r (3,3 veces)

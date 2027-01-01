@@ -1,0 +1,35 @@
+Solo palabras cifradas. Porcentajes truncados, no redondeados.
+1418,81: 363 signos, 198 palabras cifradas; seguras con la clave publicada y la regla de la letra siguiente 163 (82.3 %); seguras también con las palabras en código publicadas 176 (88.8 %); probables 22, no entendidas 0
+    probable: 1.01 [S.M.] <- him' = ?
+    probable: 1.03 [S.M.] <- him = ?
+    probable: 1.03 quanto <- rol = quanto
+    probable: 1.04 buena <- 1@ 7 11|? = bu e na
+    probable: 1.05 fe? <- 3e? = fe
+    probable: 1.06 [S.M.] <- him' = ?
+    probable: 1.06 esperaua <- 7^? 12e 13| 18| = es pe ra ua
+    probable: 1.07 [S.M.] <- him = ?
+    probable: 1.09 [S.M.] <- him = ?
+    probable: 1.09 Serenidad <- 19e 13e 11+? 2| 2 = se re ni da d
+    probable: 1.10 [u]sar <- 28 19|, = ? sar
+    probable: 1.11 concla[ue] <- 9.' 25| = con cla
+    probable: 1.11 hu[uo] <- 4@ 28. = hu ?
+    probable: 1.11 confianza? <- 9.' 3+ 8' a|, = con fi an zar
+    probable: 1.12 [S.M.] <- him = ?
+    probable: 1.13 Cardenales <- 77e^ = Cardenales
+    probable: 1.15 bien <- 1+? 7' = bi en
+    probable: 1.16 [S.M.] <- him = ?
+    probable: 1.17 [S.M.] <- him' = ?
+    probable: 1.17 Serenidad <- 19e 13e 11+? 2| 2 = se re ni da d
+    probable: 1.17 de? <- 2e? = de
+    probable: 1.18 que? <- 20e? = que
+1418,82: 146 signos, 87 palabras cifradas; seguras con la clave publicada y la regla de la letra siguiente 74 (85.0 %); seguras también con las palabras en código publicadas 77 (88.5 %); probables 10, no entendidas 0
+    probable: 1.04 de <- 2e? = de
+    probable: 1.04 [S.M.] <- him = ?
+    probable: 1.04 embie <- 7; 1+? 7 = em bi e
+    probable: 1.04 [V.m.] <- som = ?
+    probable: 1.05 mandado <- 22|' 2|? 2. = man da do
+    probable: 1.05 [S.M.] <- him' = ?
+    probable: 1.05 [V.m.] <- som = ?
+    probable: 1.06 negar <- 11e? 6|, = ne gar
+    probable: 1.06 [V.m.] <- som = ?
+    probable: 1.07 de <- 2e? = de

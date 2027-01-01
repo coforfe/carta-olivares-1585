@@ -1,0 +1,7 @@
+Prueba de control de la cifra Cg.12 publicada (olivares1585/key.tsv, Brice Dudout, commit 2686022) en EST,LEG,1418,81 y 82.
+Modelo de trigramas: 9840 letras (lecturas de Dudout de 79 y 83 + nuestra lectura de Doria, 21-12-1585); alfabeto 22.
+Clases barajadas: base 32, letter 11, alone 12, syllable 3, word 41; vocales y letras finales fijas.
+Control positivo, clave real sobre la copia de Dudout de la carta 80 (fuera del modelo): 2112 letras, -3.248 bits por letra
+
+1418,81: 781 letras de salida; clave real -3.274; 200 barajadas: mediana -4.227, máxima -3.948; barajadas con puntuación igual o mayor que la real: 0
+1418,82: 322 letras de salida; clave real -3.221; 200 barajadas: mediana -4.241, máxima -3.892; barajadas con puntuación igual o mayor que la real: 0
