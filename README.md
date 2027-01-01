@@ -68,7 +68,7 @@ It is Philip II's general cipher of 1582 (Cg.12), in the `key.tsv` of `targets/s
 
 Each sign is a number or a letter with its vowel to the right (`|` a, `e`, `+` i, `.` o, `@` u). Above it may carry `'` n, `^` s, `:` l or `*` double consonant; below, `,` r or `;` m. The notation is that of `targets/genova1418/SIGNS.md`.
 
-`analisis/aplicar.py` copies the rule of Dudout's `decode.py` and gives the same result on the 2,795 signs of his copies of letters 79, 80 and 83.
+`analisis/aplicar.py` copies the rule of Dudout's `decode.py` and gives the same result on the 2,795 signs of his copies of letters 79, 80 and 83. There is one exception, since 1 January 2027. For the reading, sign 9 alone is *c*, its base value (*electión*, *respecto*), not *p*. Cyphersolver asked for this in [issue #5948](https://github.com/dbourdeau/cyphersolver/issues/5948), and it is how we read Doria's letter of 1585 (issue #5944). It affects three words, and the count does not change. The control test still uses the key as Dudout publishes it.
 
 ## How it was done
 
@@ -85,7 +85,7 @@ The scripts run with `python3 -I analisis/<script>.py .`. They need Cyphersolver
 
 - **The archive note on the back of 81**, in cipher: not copied.
 - **The Rome originals.** Dudout already noted that the originals of these duplicates may carry a decipherment of the time. PARES does not describe them item by item.
-- **The groups *him*, *som* and sign 28.** They are proposed separately. They need testing on other Olivares letters of 1585.
+- **The groups *him*, *som* and sign 28.** They are proposed separately. They need testing on other Olivares letters of 1585. We know of no passage of the time that shows *him* or *som* with its value. We searched Cyphersolver and our own copies on 1 January 2027. *him* appears only as an open word in a letter of 1583 (#2077). Cp.30, another general cipher, has similar groups (*hom*, *ham*, *sem*), but that proves nothing in Cg.12. The `sfondrati1583` notes name two decipherments of the time that could fix them (BYU Vault MSS 518, f. 4; DECODE R9318); we have not seen them.
 - **A second, blind copy** by another person would show how many doubtful signs remain.
 
 ## Context

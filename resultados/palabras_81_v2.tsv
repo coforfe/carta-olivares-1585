@@ -40,7 +40,7 @@ lugar	palabra	signos	da_la_clave	clave_y_regla_de_letra	con_palabras_en_codigo_p
 1.04	a	8	a	segura	segura
 1.04	la	10|	la	segura	segura
 1.04	buena	1@ 7 11|?	bu e na	no segura	probable
-1.04	eleption	7 10e 9 14+ 21'	e le p ti on	segura	segura
+1.04	electión	7 10e 9 14+ 21'	e le c ti on	segura	segura
 1.04	en	7'	en	segura	segura
 1.04	que	20e	que	segura	segura
 1.04	a	8	a	segura	segura
@@ -59,7 +59,7 @@ lugar	palabra	signos	da_la_clave	clave_y_regla_de_letra	con_palabras_en_codigo_p
 1.05	a	8	a	segura	segura
 1.05	tenido	14e 11+ 2.	te ni do	segura	segura
 1.05	el	7:	el	segura	segura
-1.06	respepto	13e*^ 12e 9 14.	rres pe p to	segura	segura
+1.06	respecto	13e*^ 12e 9 14.	rres pe c to	segura	segura
 1.06	y	{	y	segura	segura
 1.06	cuenta	9@ 7' 14|	cu en ta	segura	segura
 1.06	con	9.'	con	segura	segura
@@ -146,7 +146,7 @@ lugar	palabra	signos	da_la_clave	clave_y_regla_de_letra	con_palabras_en_codigo_p
 1.14	que	20e	que	segura	segura
 1.14	por	12.,	por	segura	segura
 1.14	este	7^ 14e	es te	segura	segura
-1.14	respepto	13e^ 12e 9 14.	res pe p to	segura	segura
+1.14	respecto	13e^ 12e 9 14.	res pe c to	segura	segura
 1.14	pudiera	12@ 2+ 7 13|	pu di e ra	segura	segura
 1.14	ser	19e,	ser	segura	segura
 1.14	no	11.	no	segura	segura

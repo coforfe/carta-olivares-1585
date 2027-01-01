@@ -20,11 +20,16 @@ def leer_clave(ruta):
 
 
 CLAVE = leer_clave(RAIZ / "datos/ajenos/olivares1585/key.tsv")
+# Corrección de lectura (1-1-2027, aviso #5948 de Cyphersolver): el 9 suelto vale c, su valor base, no p
+# (electión, respecto), como en la carta de Doria de 1585 (aviso #5944). CLAVE queda tal como la publica Dudout
+# (la usa la prueba de control); la lectura y el recuento usan CLAVE_LECTURA.
+CLAVE_LECTURA = {k: dict(v) for k, v in CLAVE.items()}
+del CLAVE_LECTURA["alone"]["9"]
 
 
 def dec(t, clave=None):
     """Valor de un signo ('' = anulado, '?' = sin valor) y los estados (K, L, C, P) de las entradas que usa."""
-    clave = clave or CLAVE
+    clave = clave or CLAVE_LECTURA
     t = t.replace("?", "")
     if "°" in t:
         return "", set()

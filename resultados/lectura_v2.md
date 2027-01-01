@@ -10,9 +10,9 @@ En cursiva, lo que va en claro en el original.
 
 ## 1418,81. Copia. Roma, 10 de mayo de 1585
 
-> Con un correo que me a despachado [S.M.] e rrescibido para Serenidad la carta suya, que será con ésta; y Dios lo a hecho también de a subcedido como [S.M.] lo deseaua, assí [quanto] a la breuedad como a la [buena] eleptión, en que a sido tanta parte como Vuestra Serenidad. Ha [¿?] entendido el Cardenal, y a tenido el respepto y cuenta con el seruicio de [S.M.] que yo dél [esperaua]; y a [S.M.] e escripto, y lo mismo a hecho el Cardenal Madruzzo por su parte.
+> Con un correo que me a despachado [S.M.] e rrescibido para Serenidad la carta suya, que será con ésta; y Dios lo a hecho también de a subcedido como [S.M.] lo deseaua, assí [quanto] a la breuedad como a la [buena] electión, en que a sido tanta parte como Vuestra Serenidad. Ha [¿?] entendido el Cardenal, y a tenido el respecto y cuenta con el seruicio de [S.M.] que yo dél [esperaua]; y a [S.M.] e escripto, y lo mismo a hecho el Cardenal Madruzzo por su parte.
 >
-> Mándame [S.M.] afirme de su parte a Vuestra [Serenidad] que en el no [usar] de la persona del Cardenal en esta ocasión para juntar los botos en el [conclaue] no [huuo] ninguna falta de [confianza], porque [S.M.] la tiene grandíssima del Cardenal, sino porque la emulación que tiene con otros [Cardenales], que hiziera diffidente a algunos, que por este respepto pudiera ser no acudir [bien]; no obstante que, fuera desto, sean aficionados a [S.M.]. Como en la misma ocasión diré al Cardenal, y agora me manda [S.M.] lo diga a Vuestra [Serenidad]; y por [de] de lo demás que aquí ay terná tan buenos autores, no diré más de [que]. *[¿Y.o?] Roma 10 Mayo 1585.*
+> Mándame [S.M.] afirme de su parte a Vuestra [Serenidad] que en el no [usar] de la persona del Cardenal en esta ocasión para juntar los botos en el [conclaue] no [huuo] ninguna falta de [confianza], porque [S.M.] la tiene grandíssima del Cardenal, sino porque la emulación que tiene con otros [Cardenales], que hiziera diffidente a algunos, que por este respecto pudiera ser no acudir [bien]; no obstante que, fuera desto, sean aficionados a [S.M.]. Como en la misma ocasión diré al Cardenal, y agora me manda [S.M.] lo diga a Vuestra [Serenidad]; y por [de] de lo demás que aquí ay terná tan buenos autores, no diré más de [que]. *[¿Y.o?] Roma 10 Mayo 1585.*
 
 Notas:
 - *Serenidad* en el primer renglón va sin *Vuestra*: así lo da la cifra.
@@ -22,7 +22,7 @@ Notas:
 - *[conclaue]*: el copista escribió *con cla* y un *de* que tachó; falta *ue*.
 - *[confianza]*: la clave da *confianzar*; el rabo de r tras *za* parece una coma.
 - *por [de] de lo demás*: el primer *de* lleva un punto grueso que no entendemos.
-- *eleptión*, *respepto*: la clave da *p* al 9 suelto, como en *efepto* y *respepto* de las lecturas de Dudout.
+- *electión*, *respecto*: el 9 suelto vale *c*, su valor base (aviso #5948; como en la carta de Doria, aviso #5944). La clave de `olivares1585` le da *p* (*efepto* y *respepto* en las lecturas de Dudout); esta lectura lo corrige desde el 1-1-2027.
 
 ## 1418,82. Duplicado. [Conde de Olivares] a Juan de Idiáquez. Roma, 17 de mayo de 1585
 

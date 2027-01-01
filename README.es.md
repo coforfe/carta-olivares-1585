@@ -8,7 +8,7 @@ Archivo General de Simancas, Estado, legajo 1418 (Génova), **piezas 81 y 82**:
 
 **En pocas palabras.** Son dos cartas distintas. Las dos están en la carpetilla «Duplicado de los despachos que se enviaron por la vía de Génova a 17 de mayo de 1585», junto a las piezas 79, 80 y 83 (Olivares a Felipe II), que leyó Brice Dudout en Cyphersolver (`targets/sfondrati1583/olivares1585`, PR 5546).
 - En la **82**, Olivares escribe a Juan de Idiáquez. Dice que dio al gran Duque la carta del rey y que Idiáquez verá lo que le escribió «por la copia que será con ésta». Se queja del trabajo que da templar el humor de «ambos hermanos». Del que está en Roma no se puede fiar, y nadie hace «tan malos officios» como él y sus supuestos amigos.
-- La **81** es, con mucha probabilidad, esa copia (inferido). Es una carta a «Vuestra Serenidad» sobre la elección del papa, la «buena eleptión» que acaba de salir, y sobre «el Cardenal». Olivares dice de parte del rey que no se usó al Cardenal para juntar los votos en el cónclave, y que no fue por falta de confianza. Fue por la rivalidad que tiene con otros cardenales, que habría hecho desconfiar a algunos.
+- La **81** es, con mucha probabilidad, esa copia (inferido). Es una carta a «Vuestra Serenidad» sobre la elección del papa, la «buena electión» que acaba de salir, y sobre «el Cardenal». Olivares dice de parte del rey que no se usó al Cardenal para juntar los votos en el cónclave, y que no fue por falta de confianza. Fue por la rivalidad que tiene con otros cardenales, que habría hecho desconfiar a algunos.
 
 Las dos se leen con **la clave de Dudout, sin cambiar ni añadir ningún valor**. No llevan descifrado en el papel, y no hemos encontrado ninguna lectura anterior.
 
@@ -50,9 +50,9 @@ La lectura entera, con sus notas, está en [`resultados/lectura_v2.md`](resultad
 
 **1418,81 (copia, Roma, 10 de mayo de 1585)**
 
-> Con un correo que me a despachado [S.M.] e rrescibido para Serenidad la carta suya, que será con ésta; y Dios lo a hecho también de a subcedido como [S.M.] lo deseaua, assí [quanto] a la breuedad como a la [buena] eleptión, en que a sido tanta parte como Vuestra Serenidad. Ha [¿?] entendido el Cardenal, y a tenido el respepto y cuenta con el seruicio de [S.M.] que yo dél [esperaua]; y a [S.M.] e escripto, y lo mismo a hecho el Cardenal Madruzzo por su parte.
+> Con un correo que me a despachado [S.M.] e rrescibido para Serenidad la carta suya, que será con ésta; y Dios lo a hecho también de a subcedido como [S.M.] lo deseaua, assí [quanto] a la breuedad como a la [buena] electión, en que a sido tanta parte como Vuestra Serenidad. Ha [¿?] entendido el Cardenal, y a tenido el respecto y cuenta con el seruicio de [S.M.] que yo dél [esperaua]; y a [S.M.] e escripto, y lo mismo a hecho el Cardenal Madruzzo por su parte.
 >
-> Mándame [S.M.] afirme de su parte a Vuestra [Serenidad] que en el no [usar] de la persona del Cardenal en esta ocasión para juntar los botos en el [conclaue] no [huuo] ninguna falta de [confianza], porque [S.M.] la tiene grandíssima del Cardenal, sino porque la emulación que tiene con otros [Cardenales], que hiziera diffidente a algunos, que por este respepto pudiera ser no acudir [bien]; no obstante que, fuera desto, sean aficionados a [S.M.]. Como en la misma ocasión diré al Cardenal, y agora me manda [S.M.] lo diga a Vuestra [Serenidad]; y por [de] de lo demás que aquí ay terná tan buenos autores, no diré más de [que]. *[¿Y.o?] Roma 10 Mayo 1585.*
+> Mándame [S.M.] afirme de su parte a Vuestra [Serenidad] que en el no [usar] de la persona del Cardenal en esta ocasión para juntar los botos en el [conclaue] no [huuo] ninguna falta de [confianza], porque [S.M.] la tiene grandíssima del Cardenal, sino porque la emulación que tiene con otros [Cardenales], que hiziera diffidente a algunos, que por este respecto pudiera ser no acudir [bien]; no obstante que, fuera desto, sean aficionados a [S.M.]. Como en la misma ocasión diré al Cardenal, y agora me manda [S.M.] lo diga a Vuestra [Serenidad]; y por [de] de lo demás que aquí ay terná tan buenos autores, no diré más de [que]. *[¿Y.o?] Roma 10 Mayo 1585.*
 
 **1418,82 (duplicado, [Olivares] a Juan de Idiáquez, Roma, 17 de mayo de 1585)**
 
@@ -68,7 +68,7 @@ Es la cifra general de Felipe II de 1582 (Cg.12), en el `key.tsv` de `targets/sf
 
 Cada signo es un número o una letra con la vocal a su derecha (`|` a, `e`, `+` i, `.` o, `@` u). Encima puede llevar `'` n, `^` s, `:` l o `*` consonante doble; debajo, `,` r o `;` m. La notación es la de `targets/genova1418/SIGNS.md`.
 
-`analisis/aplicar.py` copia la regla de `decode.py` de Dudout y da lo mismo que ella en los 2.795 signos de sus copias de las cartas 79, 80 y 83.
+`analisis/aplicar.py` copia la regla de `decode.py` de Dudout y da lo mismo que ella en los 2.795 signos de sus copias de las cartas 79, 80 y 83. Hay una excepción, desde el 1-1-2027: para leer, el 9 suelto vale *c*, su valor base (*electión*, *respecto*), y no *p*, como pidió Cyphersolver en el [aviso #5948](https://github.com/dbourdeau/cyphersolver/issues/5948) y como ya se leyó en la carta de Doria de 1585 (aviso #5944). Son tres palabras y el recuento no cambia. La prueba de control sigue usando la clave tal como la publica Dudout.
 
 ## Cómo se hizo
 
@@ -85,7 +85,7 @@ Los programas se ejecutan con `python3 -I analisis/<programa>.py .`. Necesitan l
 
 - **La nota de archivo del dorso de la 81**, en cifra: sin copiar.
 - **Los originales de Roma.** Dudout ya apuntó que los originales de estos duplicados pueden llevar un descifrado de la época. PARES no los describe pieza a pieza.
-- **Los grupos *him*, *som* y el signo 28.** Se proponen aparte. Hay que probarlos en otras cartas de Olivares de 1585.
+- **Los grupos *him*, *som* y el signo 28.** Se proponen aparte. Hay que probarlos en otras cartas de Olivares de 1585. No conocemos ningún pasaje de la época que muestre *him* o *som* con su valor. Lo buscamos el 1-1-2027 en Cyphersolver y en nuestras copias. *him* solo sale como palabra abierta en una carta de 1583 (#2077). En la cifra Cp.30, otra cifra general, hay grupos parecidos (*hom*, *ham*, *sem*), pero eso no prueba nada en la Cg.12. Las notas de `sfondrati1583` citan dos descifrados de la época que podrían fijarlos (BYU Vault MSS 518, f. 4; DECODE R9318); no los hemos visto.
 - **Una segunda copia ciega**, hecha por otra persona, diría cuántos signos dudosos quedan.
 
 ## Contexto
