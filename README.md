@@ -8,7 +8,7 @@ Archivo General de Simancas, Estado, legajo 1418 (Genoa), **items 81 and 82**:
 
 **In short.** These are two different letters. Both sit in the folder "Duplicate of the dispatches sent by way of Genoa on 17 May 1585". Items 79, 80 and 83 of the same folder (Olivares to Philip II) were read by Brice Dudout on Cyphersolver (`targets/sfondrati1583/olivares1585`, PR 5546).
 - In **82**, Olivares writes to Juan de Idiáquez. He says he gave the Grand Duke the King's letter, and that Idiáquez will see what he wrote to him "by the copy that will come with this". He complains of the trouble of tempering the humour of "both brothers". The one in Rome cannot be trusted, and no one does "such bad offices" as he and his professed friends.
-- **81** is very probably that copy (inferred). It is a letter to "Your Serenity" about the papal election, the "good election" just made, and about "the Cardinal". On the King's behalf, Olivares says the Cardinal was not used to gather votes in the conclave, and that this was not for lack of trust. It was because of his rivalry with other cardinals, which would have made some of them distrustful.
+- **81** is very probably that copy (inferred). The cipher note on its back says it is the "copy of the letter the Count of Olivares wrote to the Grand Duke of Tuscany on 10 May 1585" (checked). It is a letter to "Your Serenity" about the papal election, the "good election" just made, and about "the Cardinal". On the King's behalf, Olivares says the Cardinal was not used to gather votes in the conclave, and that this was not for lack of trust. It was because of his rivalry with other cardinals, which would have made some of them distrustful.
 
 Both are read with **Dudout's key, with no value changed or added**. The papers carry no decipherment, and we have found no earlier reading.
 
@@ -35,13 +35,13 @@ Both are read with **Dudout's key, with no value changed or added**. The papers 
   - **28 = u**, in *[u]sar* and *hu[uo]*. This one is ours.
 
   All three count as holes. They will be proposed separately and must be tested on letters not used to propose them.
+- **The note on the back of 81** (image 4, turned; copied on 1 January 2027, [`transcripcion/nota_dorso_81_v1.txt`](transcripcion/nota_dorso_81_v1.txt)) is in the same cipher and the key reads all of it: *"Copia de carta que el conde de Oliuares escriuio al gran Duque de Toscana a 10 de mayo 1585"* (copy of the letter the Count of Olivares wrote to the Grand Duke of Tuscany on 10 May 1585). It has 17 cipher words, all read; "10" and "1585" are in clear. Key output: [`resultados/nota_dorso_81_salida_v1.txt`](resultados/nota_dorso_81_salida_v1.txt). This confirms that "Your Serenity" is the Grand Duke of Tuscany. The note is not part of the letter's count.
 - **Inferred (people).**
   - The writer of 82 is the Count of Olivares, ambassador in Rome: the signature and the folder say so.
-  - "Your Serenity" would be the Grand Duke of Tuscany, and "the Cardinal" his brother, Cardinal Ferdinando de' Medici. This follows from 82 ("the letter of His Majesty for the Grand Duke", "both brothers", "the one here"). It has not been checked against other sources.
+  - "The Cardinal" would be the Grand Duke's brother, Cardinal Ferdinando de' Medici. This follows from 82 ("both brothers", "the one here") and from the note on the back. It has not been checked against other sources.
 - **NOT VERIFIED.**
   - No expert has checked the reading.
   - The signs were copied once, by an AI model (Claude), in the PARES viewer. It knew the cipher, so the copy is not blind.
-  - The archive note in cipher on the back of 81 (image 4, three lines) has not been copied.
   - The originals in the Rome series, which might carry a decipherment of the time, have not been looked at.
 
 ## English translation
@@ -83,7 +83,6 @@ The scripts run with `python3 -I analisis/<script>.py .`. They need Cyphersolver
 
 ## What remains open
 
-- **The archive note on the back of 81**, in cipher: not copied.
 - **The Rome originals.** Dudout already noted that the originals of these duplicates may carry a decipherment of the time. PARES does not describe them item by item.
 - **The groups *him*, *som* and sign 28.** They are proposed separately. They need testing on other Olivares letters of 1585. We know of no passage of the time that shows *him* or *som* with its value. We searched Cyphersolver and our own copies on 1 January 2027. *him* appears only as an open word in a letter of 1583 (#2077). Cp.30, another general cipher, has similar groups (*hom*, *ham*, *sem*), but that proves nothing in Cg.12. The `sfondrati1583` notes name two decipherments of the time that could fix them (BYU Vault MSS 518, f. 4; DECODE R9318); we have not seen them.
 - **A second, blind copy** by another person would show how many doubtful signs remain.

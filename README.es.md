@@ -8,7 +8,7 @@ Archivo General de Simancas, Estado, legajo 1418 (Génova), **piezas 81 y 82**:
 
 **En pocas palabras.** Son dos cartas distintas. Las dos están en la carpetilla «Duplicado de los despachos que se enviaron por la vía de Génova a 17 de mayo de 1585», junto a las piezas 79, 80 y 83 (Olivares a Felipe II), que leyó Brice Dudout en Cyphersolver (`targets/sfondrati1583/olivares1585`, PR 5546).
 - En la **82**, Olivares escribe a Juan de Idiáquez. Dice que dio al gran Duque la carta del rey y que Idiáquez verá lo que le escribió «por la copia que será con ésta». Se queja del trabajo que da templar el humor de «ambos hermanos». Del que está en Roma no se puede fiar, y nadie hace «tan malos officios» como él y sus supuestos amigos.
-- La **81** es, con mucha probabilidad, esa copia (inferido). Es una carta a «Vuestra Serenidad» sobre la elección del papa, la «buena electión» que acaba de salir, y sobre «el Cardenal». Olivares dice de parte del rey que no se usó al Cardenal para juntar los votos en el cónclave, y que no fue por falta de confianza. Fue por la rivalidad que tiene con otros cardenales, que habría hecho desconfiar a algunos.
+- La **81** es, con mucha probabilidad, esa copia (inferido). La nota en cifra de su dorso dice que es la «copia de carta que el conde de Oliuares escriuio al gran Duque de Toscana a 10 de mayo 1585» (comprobado). Es una carta a «Vuestra Serenidad» sobre la elección del papa, la «buena electión» que acaba de salir, y sobre «el Cardenal». Olivares dice de parte del rey que no se usó al Cardenal para juntar los votos en el cónclave, y que no fue por falta de confianza. Fue por la rivalidad que tiene con otros cardenales, que habría hecho desconfiar a algunos.
 
 Las dos se leen con **la clave de Dudout, sin cambiar ni añadir ningún valor**. No llevan descifrado en el papel, y no hemos encontrado ninguna lectura anterior.
 
@@ -35,13 +35,13 @@ Las dos se leen con **la clave de Dudout, sin cambiar ni añadir ningún valor**
   - **28 = u**, en *[u]sar* y *hu[uo]*. Es nuestro.
 
   Las tres cuentan como huecos. Se propondrán aparte y habrá que probarlas en cartas que no se usaron para proponerlas.
+- **La nota del dorso de la 81** (imagen 4, girada; copiada el 1-1-2027, [`transcripcion/nota_dorso_81_v1.txt`](transcripcion/nota_dorso_81_v1.txt)) va en la misma cifra y se lee entera con la clave: *«Copia de carta que el conde de Oliuares escriuio al gran Duque de Toscana a 10 de mayo 1585»*. Son 17 palabras en cifra, todas leídas; «10» y «1585» van en claro. Salida de la clave: [`resultados/nota_dorso_81_salida_v1.txt`](resultados/nota_dorso_81_salida_v1.txt). Así queda comprobado que «Vuestra Serenidad» es el gran duque de Toscana. Esta nota no entra en el recuento de la carta.
 - **Inferido (personas).**
   - El autor de la 82 es el conde de Olivares, embajador en Roma: lo dicen la firma y la carpetilla.
-  - «Vuestra Serenidad» sería el gran duque de Toscana, y «el Cardenal», su hermano, el cardenal Fernando de Médici. Se deduce de la 82 («la carta de S.M. para el gran Duque», «ambos hermanos», «el de aquí»). No está comprobado en otras fuentes.
+  - «El Cardenal» sería el hermano del gran duque, el cardenal Fernando de Médici. Se deduce de la 82 («ambos hermanos», «el de aquí») y de la nota del dorso. No está comprobado en otras fuentes.
 - **NO VERIFICADO.**
   - Ningún experto ha revisado la lectura.
   - Los signos los copió una vez un modelo de IA (Claude), en el visor de PARES. Conocía la cifra, así que la copia no es ciega.
-  - No se ha copiado la nota de archivo en cifra del dorso de la 81 (imagen 4, tres renglones).
   - No se han mirado los originales de la serie de Roma, que podrían llevar un descifrado de la época.
 
 ## Lectura
@@ -83,7 +83,6 @@ Los programas se ejecutan con `python3 -I analisis/<programa>.py .`. Necesitan l
 
 ## Lo que queda abierto
 
-- **La nota de archivo del dorso de la 81**, en cifra: sin copiar.
 - **Los originales de Roma.** Dudout ya apuntó que los originales de estos duplicados pueden llevar un descifrado de la época. PARES no los describe pieza a pieza.
 - **Los grupos *him*, *som* y el signo 28.** Se proponen aparte. Hay que probarlos en otras cartas de Olivares de 1585. No conocemos ningún pasaje de la época que muestre *him* o *som* con su valor. Lo buscamos el 1-1-2027 en Cyphersolver y en nuestras copias. *him* solo sale como palabra abierta en una carta de 1583 (#2077). En la cifra Cp.30, otra cifra general, hay grupos parecidos (*hom*, *ham*, *sem*), pero eso no prueba nada en la Cg.12. Las notas de `sfondrati1583` citan dos descifrados de la época que podrían fijarlos (BYU Vault MSS 518, f. 4; DECODE R9318); no los hemos visto.
 - **Una segunda copia ciega**, hecha por otra persona, diría cuántos signos dudosos quedan.

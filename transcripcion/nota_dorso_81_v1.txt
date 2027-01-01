@@ -1,0 +1,16 @@
+# Nota de archivo en cifra del dorso de la 81: AGS, EST,LEG,1418,81 (PARES 3582537), imagen 4 (dbCode 27876285), girada 90 grados.
+# Copiada a mano el 1-1-2027 en el visor de PARES (imagen de 972 x 1289 píxeles, ampliada en pantalla hasta unas 6 veces), después de leer
+# la carta: quien copia conoce la clave, así que la copia no es ciega. Notación de carta_81_v2.txt.
+# Tres renglones en cifra y un cuarto con dos signos en cifra y el año en claro; debajo, una rúbrica.
+# Notas de forma:
+# - «2e»: en el último signo de d.01 y en los 2e de d.03 y d.04 el lazo de la e es grande y abierto, como una ρ; en «8 2e 79» es el lazo pequeño de siempre.
+# - «21»: en d.02 el 21 está escrito de corrido y parece «ue».
+# - «31|'»: un 3 y un 1 unidos por una barra que no pasa del trazo (la «H» de la notación), con una raya inclinada encima.
+# - «14.^»: el capuchón (^) va entre el 14. y el 9|, más cerca del 9; se asigna al 14. por la regla de la clave (la coda cierra la sílaba anterior).
+# - «11|»: un 1 y otro 1 unidos por una barra que no pasa del trazo.
+# - «58=»: 58 con una raya larga debajo.
+# - «<10>»: 10 con una raya encima: número en claro.
+d.01	9. 12+ 8 2e 79 20e 7: 9.' 2e 2e
+d.02	21 10+ 18| 13e^ 7^ 26+ 18+ 21
+d.03	8: 31|' 58= 2e 14.^ 9| 11| 8 <10>
+d.04	2e 22| 17. <1585>
