@@ -96,6 +96,6 @@ Gregory XIII died in April 1585, and on the 24th of that month the conclave elec
 
 - Documents: Archivo General de Simancas, Estado, legajo 1418, items 81 and 82, on PARES (Spanish Ministry of Culture; "free reproduction"). The images were seen in the PARES viewer; they are not reproduced here.
 - Cg.12 key: **tttzqw** (`targets/sfondrati1583`), **Brice Dudout** (`genova1418` and `olivares1585`, PR 5546), **Satoshi Tomokiyo** (next-letter rule, Cryptiana), **CraigVG** (issue 5493) and coforfe (issue 5498), on [Cyphersolver](https://github.com/dbourdeau/cyphersolver).
-- Work by coforfe with help from Claude (Anthropic). Sent to Cyphersolver: issue pending.
+- Work by coforfe with help from Claude (Anthropic). Sent to Cyphersolver: [issue #5948](https://github.com/dbourdeau/cyphersolver/issues/5948).
 - Licence: code, MIT ([LICENSE](LICENSE)); texts, transcriptions and tables, CC BY 4.0 ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
 - Other letters in the series: [cartas-cifradas](https://github.com/coforfe/cartas-cifradas).

@@ -96,6 +96,6 @@ En abril de 1585 murió Gregorio XIII, y el 24 de ese mes el cónclave eligió a
 
 - Documentos: Archivo General de Simancas, Estado, legajo 1418, piezas 81 y 82, en PARES (Ministerio de Cultura; «Libre reproducción»). Las imágenes se vieron en el visor de PARES y no se reproducen aquí.
 - Clave Cg.12: **tttzqw** (`targets/sfondrati1583`), **Brice Dudout** (`genova1418` y `olivares1585`, PR 5546), **Satoshi Tomokiyo** (regla de la letra siguiente, Cryptiana), **CraigVG** (aviso 5493) y coforfe (aviso 5498), en [Cyphersolver](https://github.com/dbourdeau/cyphersolver).
-- Trabajo de coforfe con ayuda de Claude (Anthropic). Enviado a Cyphersolver: aviso pendiente.
+- Trabajo de coforfe con ayuda de Claude (Anthropic). Enviado a Cyphersolver: [aviso #5948](https://github.com/dbourdeau/cyphersolver/issues/5948).
 - Licencia: código, MIT ([LICENSE](LICENSE)); textos, transcripciones y tablas, CC BY 4.0 ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
 - Otras cartas de la serie: [cartas-cifradas](https://github.com/coforfe/cartas-cifradas).
